@@ -1,5 +1,5 @@
 # TradingView Scanner
-This data is retrieved from TradingView Scanner API, Last updated at 2026-12-24T11:05:11.475Z
+This data is retrieved from TradingView Scanner API, Last updated at 2026-12-24T18:00:03.067Z
 
 ## Recomendation
 | Stoch | WR | BBPower | UO | Ichimoku | RSI | HullMA9 |
@@ -34,9 +34,9 @@ This data is retrieved from TradingView Scanner API, Last updated at 2026-12-24T
 ## Technical Indicators
 | RSI | Stoch.K | Stoch.D | CCI20 | ADX | ADX-DI | AO | Mom | MACD | MACD | W.R | HullMA9 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 62.36 | 63.06 | 56.88 | 119.41 | 25.90 | 12.79 | 905.18 | 2690.65 | 462.98 | 286.04 | -28.50 | 47664.26 |
+| 69.23 | 85.47 | 75.44 | 166.48 | 30.07 | 10.58 | 1660.18 | 2487.49 | 740.74 | 432.49 | -8.45 | 49304.16 |
 
 ## EMA & SMA
 | EMA10 | SMA10 | EMA20 | SMA20 | EMA30 | SMA30 | EMA50 | SMA50 | EMA100 | SMA100 | EMA200 | SMA200 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 47147.70 | 47313.39 | 46714.91 | 46298.72 | 46502.43 | 46390.71 | 46434.06 | 45889.69 | 47611.27 | 46564.16 | 52032.47 | 51571.48 |
+| 47915.15 | 47713.86 | 47215.80 | 46693.72 | 46874.08 | 46553.27 | 46668.35 | 46100.66 | 47684.65 | 46609.65 | 51982.00 | 51486.65 |
